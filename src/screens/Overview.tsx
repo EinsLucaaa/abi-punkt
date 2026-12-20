@@ -149,7 +149,7 @@ function Tile({ bg, icon, value, max, label, sub }: { bg: string; icon: keyof ty
     <View style={{ flex: 1, backgroundColor: bg, borderRadius: 26, padding: 14, paddingHorizontal: 16, gap: 14 }}>
       <View style={{ width: 34, height: 34, borderRadius: 17, backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center' }}><Feather name={icon} size={17} color={C.ink} /></View>
       <View>
-        <T w={800} size={30} style={{ letterSpacing: -0.9, lineHeight: 32 }}><Count value={value} ms={700}>{(n) => String(Math.round(n))}</Count><T w={700} size={15} color={sub}> /{max}</T></T>
+        <T w={800} size={30} style={{ letterSpacing: -0.9, lineHeight: 36, paddingRight: 3, marginVertical: -2 }}><Count value={value} ms={700}>{(n) => String(Math.round(n))}</Count><T w={700} size={15} color={sub}> /{max}</T></T>
         <T w={700} size={14} style={{ marginTop: 4 }}>{label}</T>
       </View>
     </View>

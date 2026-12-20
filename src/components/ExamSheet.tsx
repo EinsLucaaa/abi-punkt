@@ -46,14 +46,14 @@ export function ExamSheet({ visible, onClose, index }: { visible: boolean; onClo
       <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
         <Press accessibilityLabel="Einen Punkt weniger" onPress={() => step(-1)} style={{ width: 60, height: 60, borderRadius: 30, backgroundColor: C.bg, alignItems: 'center', justifyContent: 'center' }}><Feather name="minus" size={26} color={C.ink} /></Press>
         <View style={{ alignItems: 'center' }}>
-          <Pop value={pts}><T w={800} size={84} style={{ letterSpacing: -4, lineHeight: 88 }}>{pts ?? '–'}</T></Pop>
+          <Pop value={pts}><T w={800} size={84} style={{ letterSpacing: -4, lineHeight: 100, paddingRight: 8, marginVertical: -6 }}>{pts ?? '–'}</T></Pop>
           <T w={700} size={14} color={C.muted}>{pts === null ? 'noch offen' : `× ${String(cfg.examMult).replace('.', ',')} = ${Math.round(pts * cfg.examMult * 10) / 10} P`}</T>
         </View>
         <Press accessibilityLabel="Einen Punkt mehr" onPress={() => step(1)} style={{ width: 60, height: 60, borderRadius: 30, backgroundColor: C.ink, alignItems: 'center', justifyContent: 'center' }}><Feather name="plus" size={26} color="#fff" /></Press>
       </View>
       <View style={{ borderRadius: 24, backgroundColor: C.accent, paddingVertical: 14, paddingHorizontal: 18, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
         <View><T w={700} size={14}>Dein Abi-Schnitt damit</T><T w={600} size={14}>{calc.projTotal} / 900 Punkte</T></View>
-        <T w={800} size={44} style={{ letterSpacing: -2, lineHeight: 46 }}>{calc.grade === null ? '–,–' : <Count value={calc.grade * 10} ms={250}>{(n) => (n / 10).toFixed(1).replace('.', ',')}</Count>}</T>
+        <T w={800} size={44} style={{ letterSpacing: -2, lineHeight: 54, paddingRight: 4, marginVertical: -3 }}>{calc.grade === null ? '–,–' : <Count value={calc.grade * 10} ms={250}>{(n) => (n / 10).toFixed(1).replace('.', ',')}</Count>}</T>
       </View>
     </Sheet>
   );

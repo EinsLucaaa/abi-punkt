@@ -43,7 +43,7 @@ export function Halbjahr({ term: t0 }: { term: number }) {
           <Svg width={200} height={120} viewBox="0 0 200 120" fill="none" stroke="#fff" strokeWidth={9} strokeLinecap="round" style={{ position: 'absolute', right: 70, top: -10, opacity: 0.35 }}><Path d="M10 100 C60 20 100 120 190 30" /></Svg>
           <View>
             <T w={700} size={14}>Ø Halbjahr</T>
-            <T w={800} size={64} style={{ letterSpacing: -3.2, lineHeight: 66 }}>{avg === null ? '–' : <Count value={avg * 10} ms={400}>{(n) => fmt(n / 10)}</Count>}</T>
+            <T w={800} size={64} style={{ letterSpacing: -3.2, lineHeight: 78, paddingRight: 8, marginVertical: -6 }}>{avg === null ? '–' : <Count value={avg * 10} ms={400}>{(n) => fmt(n / 10)}</Count>}</T>
             <T w={700} size={13}>Punkte · {rows.length} Fächer</T>
           </View>
           <View style={{ alignItems: 'flex-end', gap: 6 }}>

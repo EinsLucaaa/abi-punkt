@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon.png" width="96" height="96" alt="Abi Punkt app icon" />
+<img src="docs/brand/logo.png" width="112" height="112" alt="Abi Punkt app icon" />
 
 # Abi Punkt
 

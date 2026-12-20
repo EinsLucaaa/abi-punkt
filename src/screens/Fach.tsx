@@ -58,7 +58,7 @@ export function Fach({ sid, term: t0 }: { sid: string; term: number }) {
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
           <SubjectIcon name={sub.name} icon={iconFor(sub)} size={58} color={colorFor(sub)} />
           <View style={{ flex: 1, gap: 4 }}>
-            <T w={800} size={30} numberOfLines={1} style={{ letterSpacing: -0.9, lineHeight: 32 }}>{sub.name}</T>
+            <T w={800} size={30} numberOfLines={1} style={{ letterSpacing: -0.9, lineHeight: 37 }}>{sub.name}</T>
             <View style={{ flexDirection: 'row', gap: 5 }}>
               {examIdx >= 0 ? <View style={{ paddingHorizontal: 7, paddingVertical: 3, borderRadius: 7, backgroundColor: C.ink }}><T w={800} size={11} color="#fff">{`P${examIdx + 1}`}</T></View> : null}
               {sub.lk ? <View style={{ paddingHorizontal: 7, paddingVertical: 3, borderRadius: 7, backgroundColor: C.lav }}><T w={800} size={11}>LK · 2×</T></View> : null}
@@ -117,7 +117,7 @@ export function Fach({ sid, term: t0 }: { sid: string; term: number }) {
               {fixed ? (
                 <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 4 }}>
                   <Press accessibilityLabel="Einen Punkt weniger" onPress={() => { tap(); dispatch({ t: 'fix', sid: sub.id, term, on: true, v: Math.max(0, (final ?? 10) - 1) }); }} style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: C.bg, alignItems: 'center', justifyContent: 'center' }}><Feather name="minus" size={20} color={C.ink} /></Press>
-                  <Pop value={final}><T w={800} size={40} style={{ letterSpacing: -1.2 }}>{final ?? '–'} P</T></Pop>
+                  <Pop value={final}><T w={800} size={40} style={{ letterSpacing: -1.2, lineHeight: 48, paddingRight: 4 }}>{final ?? '–'} P</T></Pop>
                   <Press accessibilityLabel="Einen Punkt mehr" onPress={() => { tap(); dispatch({ t: 'fix', sid: sub.id, term, on: true, v: Math.min(15, (final ?? 10) + 1) }); }} style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: C.ink, alignItems: 'center', justifyContent: 'center' }}><Feather name="plus" size={20} color="#fff" /></Press>
                 </View>
               ) : null}

@@ -73,7 +73,7 @@ export function Welcome({ onStart, onSkip, onDemo }: { onStart: () => void; onSk
           </Svg>
           </Fly>
           <Fly fx={-220} fy={40} fr={-40} rot={-6} delay={250} bob={6} bobMs={1700} style={[sticky, { left: 22, top: 196, backgroundColor: '#fff', borderRadius: 22, paddingVertical: 12, paddingHorizontal: 16 }]}>
-            <T w={700} size={12} color={C.muted}>Dein Schnitt</T><T w={800} size={38} style={{ letterSpacing: -1.5, lineHeight: 40 }}>1,4</T>
+            <T w={700} size={12} color={C.muted}>Dein Schnitt</T><T w={800} size={38} style={{ letterSpacing: -1.5, lineHeight: 46, paddingRight: 4, marginVertical: -3 }}>1,4</T>
           </Fly>
           <Fly fx={220} fy={-30} fr={40} rot={5} delay={420} bob={5} bobMs={1400} style={[sticky, { right: 20, top: 214, backgroundColor: C.yellow, borderRadius: 16, paddingVertical: 10, paddingHorizontal: 14 }]}>
             <T w={700} size={14}>Mathe LK · 14 P</T>

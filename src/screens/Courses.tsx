@@ -44,7 +44,7 @@ export function Courses() {
 
         <View style={{ backgroundColor: C.accent, borderRadius: 26, paddingVertical: 14, paddingHorizontal: 18, flexDirection: 'row', alignItems: 'center', gap: 16 }}>
           <View>
-            <T w={800} size={34} style={{ letterSpacing: -1, lineHeight: 36 }}>{counted}<T w={700} size={17}> /{cfg.slots}</T></T>
+            <T w={800} size={34} style={{ letterSpacing: -1, lineHeight: 42, paddingRight: 4, marginVertical: -3 }}>{counted}<T w={700} size={17}> /{cfg.slots}</T></T>
             <T w={700} size={13}>eingebracht</T>
           </View>
           <View style={{ flex: 1, gap: 8 }}>
@@ -72,7 +72,7 @@ export function Courses() {
               <Press accessibilityLabel={`${s.name} bearbeiten`} onPress={() => { tap(); router.push({ pathname: '/fach', params: { sid: s.id, term: '0' } }); }} style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 8, minWidth: 0 }}>
                 <SubjectIcon name={s.name} icon={iconFor(s)} size={30} color={colorFor(s)} />
                 <View style={{ flexShrink: 1, gap: 3 }}>
-                  <T w={700} size={16} numberOfLines={1}>{s.name}</T>
+                  <T w={700} size={16} numberOfLines={2}>{s.name}</T>
                   {(() => { const pi = exams.findIndex((e) => e.subjectId === s.id); return s.lk || pi >= 0 ? (
                     <View style={{ flexDirection: 'row', gap: 4 }}>
                       {s.lk ? <View style={{ paddingHorizontal: 6, paddingVertical: 2, borderRadius: 7, backgroundColor: C.lav }}><T w={800} size={10}>LK</T></View> : null}

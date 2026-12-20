@@ -43,7 +43,7 @@ export function NoteSheet({ visible, onClose, subjectId, term: startTerm }: { vi
         <Segmented options={SEM_LABELS} value={term} onChange={setTerm} />
         <View style={{ flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'space-between' }}>
           <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8 }}>
-            <Pop value={v}><T w={800} size={72} style={{ letterSpacing: -3.5, lineHeight: 70 }}>{v === null || !open ? '–' : v}</T></Pop>
+            <Pop value={v}><T w={800} size={72} style={{ letterSpacing: -3.5, lineHeight: 86, paddingRight: 8, marginVertical: -8 }}>{v === null || !open ? '–' : v}</T></Pop>
             <T w={700} size={18} color={C.muted}>Punkte</T>
           </View>
           {v !== null && open ? (

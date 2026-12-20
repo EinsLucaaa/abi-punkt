@@ -66,7 +66,7 @@ export function Optimize() {
             <View style={{ backgroundColor: C.accent, borderRadius: 28, padding: 16, paddingHorizontal: 18, gap: 12 }}>
               <View style={{ flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'space-between' }}>
                 <View><T w={700} size={13}>Block I mit deiner Auswahl</T><T w={800} size={40} style={{ letterSpacing: -1.5, lineHeight: 48 }}>{calc.block1}<T w={700} size={18}> / {calc.block1Max}</T></T></View>
-                <View style={{ alignItems: 'flex-end' }}><T w={700} size={13}>Abi-Schnitt</T><T w={800} size={30} style={{ lineHeight: 36 }}>{calc.grade === null ? '–' : f1(calc.grade)}</T></View>
+                <View style={{ alignItems: 'flex-end' }}><T w={700} size={13}>Abi-Schnitt</T><T w={800} size={30} style={{ lineHeight: 36, paddingRight: 3 }}>{calc.grade === null ? '–' : f1(calc.grade)}</T></View>
               </View>
               <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
                 <View style={{ height: 30, paddingHorizontal: 10, borderRadius: 15, backgroundColor: '#fff', justifyContent: 'center' }}><T w={800} size={13}>{counted} / {cfg.slots}</T></View>
