@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "notan",
+    "name": "Abi Punkt",
     "slug": "notan",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -20,6 +20,13 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-font",
+      "expo-router",
+      "expo-sharing"
+    ],
+    "backgroundColor": "#F2F3F7",
+    "scheme": "abipunkt"
   }
 }
