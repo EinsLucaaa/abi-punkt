@@ -76,6 +76,10 @@ Grade     floor((1020 - points) / 18) / 10
 > [!IMPORTANT]
 > The state rules are an **approximation of the KMK model**, not an official calculation. Rules differ between states and schools, so always check your school's regulations before relying on a result.
 
+## App Store assets
+
+Ready-made 1290x2796 screenshots (iPhone 6.9") live in [`docs/store`](docs/store). Re-render them with `docs/store/render.sh` after changing `slides.html` or the raw captures.
+
 ## Getting started
 
 **Requirements:** Node.js 20+, and the [Expo Go](https://expo.dev/go) app on your phone (or an iOS simulator / Android emulator).
