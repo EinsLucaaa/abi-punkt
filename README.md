@@ -78,7 +78,7 @@ Grade     floor((1020 - points) / 18) / 10
 
 ## App Store assets
 
-Ready-made 1290x2796 screenshots (iPhone 6.9") live in [`docs/store`](docs/store). Re-render them with `docs/store/render.sh` after changing `slides.html` or the raw captures.
+Ready-made 1290x2796 screenshots (7 slides, iPhone 6.9") live in [`docs/store`](docs/store). Re-render them with `docs/store/render.sh` after changing `slides.html` or the raw captures.
 
 ## Getting started
 
